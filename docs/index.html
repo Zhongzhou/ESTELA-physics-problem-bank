@@ -71,6 +71,21 @@ hr{border:none;border-top:1px solid var(--border);margin:0 2rem}
 .types-grid{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
 .type-pill{font-family:var(--font-m);font-size:.82rem;padding:.18rem .5rem;border-radius:4px;background:var(--bg2);border:1px solid var(--border);color:var(--ink3)}
 
+/* Bank statistics (filled in by scripts/build_bank_stats.py) */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.9rem}
+.stat-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem}
+.stat-course{font-family:var(--font-m);font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink4);margin-bottom:.6rem}
+.stat-nums{display:flex;gap:2rem}
+.stat-nums div{display:flex;flex-direction:column}
+.stat-nums b{font-family:var(--font-d);font-weight:400;font-size:2.2rem;line-height:1.1;color:var(--ink)}
+.stat-nums span{font-size:.87rem;color:var(--ink3)}
+.stat-types{margin-top:.9rem;font-size:.85rem;color:var(--ink3)}
+.stat-types summary{cursor:pointer;font-family:var(--font-m);font-size:.8rem;color:var(--ink3)}
+.stat-types summary:hover{color:var(--ink)}
+.stat-types ul{list-style:none;margin-top:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.15rem 1.2rem}
+.stat-types li{display:flex;justify-content:space-between;border-bottom:1px dotted var(--border);padding:.1rem 0}
+.stat-types li span:last-child{font-family:var(--font-m);color:var(--ink2)}
+
 /* Footer */
 footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2rem;text-align:center;font-family:var(--font-m);font-size:.85rem;color:var(--ink4)}
 footer a{color:var(--ink3);text-decoration:none}
@@ -103,6 +118,40 @@ footer a:hover{color:var(--ink)}
   </div>
   <p style="margin-top: 2rem; font-size: 0.82rem; color: var(--ink3); font-family: var(--font-m);">Creation of this repository is supported by: National Science Foundation NSF-2421299/NSF-1845436. Gates Foundation INV-076932</p>
 </div>
+
+<hr>
+
+<!-- BANK-STATS:BEGIN -->
+<div class="section" id="banks">
+  <div class="section-title">Problem banks</div>
+  <div class="section-sub">Banks available in the Exam Builder, by course. Draft and deprecated banks are not counted.</div>
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-course">PHY I Mechanics</div>
+      <div class="stat-nums">
+        <div><b>34</b><span>problem banks</span></div>
+        <div><b>12</b><span>topics</span></div>
+      </div>
+      <details class="stat-types">
+        <summary>788 problems by type</summary>
+        <ul><li><span>Numerical</span><span>357</span></li><li><span>Multiple Choice</span><span>237</span></li><li><span>Multiple Answer</span><span>112</span></li><li><span>Categorization</span><span>82</span></li></ul>
+      </details>
+    </div>
+    <div class="stat-card">
+      <div class="stat-course">PHY II EM</div>
+      <div class="stat-nums">
+        <div><b>4</b><span>problem banks</span></div>
+        <div><b>3</b><span>topics</span></div>
+      </div>
+      <details class="stat-types">
+        <summary>138 problems by type</summary>
+        <ul><li><span>Numerical</span><span>96</span></li><li><span>Multiple Choice</span><span>30</span></li><li><span>Formula</span><span>12</span></li></ul>
+      </details>
+    </div>
+  </div>
+  <p class="version-badge" style="margin-top:1rem">Counted November 30, 2026</p>
+</div>
+<!-- BANK-STATS:END -->
 
 <hr>
 
