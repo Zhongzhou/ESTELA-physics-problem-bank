@@ -49,7 +49,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      # build_standalone_html.py is standard library only, so there is nothing to install.
+      # build_standalone_html.py is standard library only; build_bank_stats.py needs PyYAML.
+      - name: Install PyYAML
+        run: pip install pyyaml==6.0.2
+
+      # Fills the per-course bank counts on the front page, using the same rules the
+      # Exam Builder uses to decide what is a bank (has questions, not draft/deprecated).
+      - name: Update bank statistics on the front page
+        run: python scripts/build_bank_stats.py
 
       - name: Rebuild both published builds
         run: |
