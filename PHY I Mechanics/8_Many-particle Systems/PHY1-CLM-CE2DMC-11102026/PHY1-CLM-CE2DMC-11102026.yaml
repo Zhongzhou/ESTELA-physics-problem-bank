@@ -4,7 +4,7 @@ bank_info:
     description: |-
       Multiple-choice conversion of the numerical bank PHY1-CLM-CE2D-10232025. Each problem asks for a speed after a split, a launch, or a sticking collision in two dimensions.
     date created: 11-10-2026 # Today's date 
-    status: draft # Only use 'draft', 'ready', 'deployed', and 'deprecated' for this field.
+    status: ready # Only use 'draft', 'ready', 'deployed', and 'deprecated' for this field.
     learning objectives:
     generation prompts: # The following are the prompts that generated the questions in the problem bank.
         - prompt 1: |

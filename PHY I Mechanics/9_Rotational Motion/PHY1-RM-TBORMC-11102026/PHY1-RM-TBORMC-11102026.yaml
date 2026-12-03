@@ -4,7 +4,7 @@ bank_info:
     description: |-
       Multiple-choice conversion of the numerical bank PHY1-RM-TBOR-11112025. Torque balance on a uniform thin rod, with one force at an angle and one hanging block. The locations of the force, the block, and the pivot change between problems.
     date created: 11-10-2026 # Today's date 
-    status: draft # Only use 'draft', 'ready', 'deployed', and 'deprecated' for this field.
+    status: deployed # Only use 'draft', 'ready', 'deployed', and 'deprecated' for this field.
     learning objectives:
     generation prompts: # The following are the prompts that generated the questions in the problem bank.
         - prompt 1: |
